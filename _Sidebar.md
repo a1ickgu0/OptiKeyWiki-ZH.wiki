@@ -1,10 +1,10 @@
-## **[首页(Home)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Home.md)**
-## **[点击下载(Download) ⇩](https://github.com/JuliusSweetland/OptiKey/releases/download/v2.0.7/OptiKeySetup-2.0.7.exe)**
-## **[入门教程(GET STARTED)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Get-started.md)**
-## **[资助项目(SUPPORT THE PROJECT $)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Support-the-project.md)**
-## **[眼动仪支持(SUPPORT EYE TRACKERS)](https://github.com/OptiKey/OptiKey/wiki/Supported-eye-trackers.md)**
-## **[语言支持(LANGUAGE SUPPORT)](https://github.com/OptiKey/OptiKey/wiki/Supported-languages.md)**
-## **[视频(Videos)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Videos.md)**
+**[首页(Home)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Home.md)**
+**[点击下载(Download) ⇩](https://github.com/JuliusSweetland/OptiKey/releases/download/v2.0.7/OptiKeySetup-2.0.7.exe)**
+**[入门教程(GET STARTED)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Get-started.md)**
+**[资助项目(SUPPORT THE PROJECT $)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Support-the-project.md)**
+**[眼动仪支持(SUPPORT EYE TRACKERS)](https://github.com/OptiKey/OptiKey/wiki/Supported-eye-trackers.md)**
+**[语言支持(LANGUAGE SUPPORT)](https://github.com/OptiKey/OptiKey/wiki/Supported-languages.md)**
+**[视频(Videos)](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Videos.md)**
 
 **用户指南**
 
