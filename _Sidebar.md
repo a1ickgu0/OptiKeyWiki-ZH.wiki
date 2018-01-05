@@ -19,7 +19,7 @@
 * [使用眼动仪](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Using-eye-trackers.md)
 * [使用网络摄像头](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Using-webcams.md)
 * [修改选择方式](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Change-selection-method.md)
-* [语音](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Speech.md)(https://github.com/jobbole/OptiKeyWiki-ZH/commits?author=ReeRay)
+* [语音](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Speech.md)
 * [语音银行](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Voice-banking.md)
 * [模拟键盘](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Simulate-a-keyboard.md)  
 * [模拟鼠标](https://github.com/jobbole/OptiKeyWiki-ZH/blob/master/Simulate-a-mouse.md)
